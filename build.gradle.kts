@@ -40,7 +40,7 @@ dependencies {
 
   implementation("org.apache.tomcat.embed:tomcat-embed-core:11.0.29")
 
-  implementation("org.springframework.boot:spring-boot-starter-web:4.1.2")
+  implementation("org.springframework.boot:spring-boot-starter-web:4.2.0")
   implementation("org.springframework:spring-core:7.1.0")
 
   implementation("io.jsonwebtoken:jjwt:0.13.0")

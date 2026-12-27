@@ -55,7 +55,7 @@ dependencies {
 
   implementation("com.maxmind.geoip2:geoip2:5.3.0")
 
-  implementation("com.google.zxing:core:3.5.4")
+  implementation("com.google.zxing:core:3.6.0")
   implementation("com.google.zxing:javase:3.5.4")
 }
 
